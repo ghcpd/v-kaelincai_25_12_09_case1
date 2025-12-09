@@ -1,0 +1,52 @@
+[
+  {
+    "case": "basic_create",
+    "payload": {
+      "user_id": "user_1",
+      "start_time": "2025-12-09T10:00:00Z",
+      "end_time": "2025-12-09T10:30:00Z",
+      "title": "Quick sync",
+      "attendees": ["a@example.com","b@example.com"]
+    }
+  },
+  {
+    "case": "overlapping",
+    "payload": {
+      "user_id": "user_1",
+      "start_time": "2025-12-09T10:15:00Z",
+      "end_time": "2025-12-09T11:00:00Z",
+      "title": "Overlap meeting",
+      "attendees": []
+    }
+  },
+  {
+    "case": "large_notes",
+    "payload": {
+      "user_id": "user_2",
+      "start_time": "2025-12-09T12:00:00Z",
+      "end_time": "2025-12-09T12:45:00Z",
+      "title": "Review",
+      "notes": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  },
+  {
+    "case": "idempotency_test",
+    "payload": {
+      "user_id": "user_3",
+      "start_time": "2025-12-09T15:00:00Z",
+      "end_time": "2025-12-09T15:30:00Z",
+      "title": "User test",
+      "attendees": ["c@example.com"]
+    }
+  },
+  {
+    "case": "compensation_test",
+    "payload": {
+      "user_id": "user_4",
+      "start_time": "2025-12-09T16:00:00Z",
+      "end_time": "2025-12-09T16:30:00Z",
+      "title": "Will require compensation",
+      "attendees": []
+    }
+  }
+]
