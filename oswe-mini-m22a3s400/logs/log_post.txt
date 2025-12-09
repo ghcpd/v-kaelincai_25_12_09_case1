@@ -1,0 +1,2 @@
+2025-12-09T12:00:00Z app.create appointment=req-200 appt=appt-1 status=PENDING
+2025-12-09T12:00:00Z app.confirm attempt=1 appt=appt-1 status=CONFIRMED

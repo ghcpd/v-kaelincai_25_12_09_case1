@@ -1,0 +1,7 @@
+[
+  {"request_id": "req-100", "patient_id": "p-1", "slot": "2025-12-15T09:00:00Z"},
+  {"request_id": "req-101", "patient_id": "p-2", "slot": "2025-12-15T10:00:00Z"},
+  {"request_id": "req-102", "patient_id": "p-3", "slot": "2025-12-15T11:00:00Z"},
+  {"request_id": "req-103", "patient_id": "p-4", "slot": "2025-12-15T12:00:00Z"},
+  {"request_id": "req-104", "patient_id": "p-5", "slot": "2025-12-15T13:00:00Z"}
+]

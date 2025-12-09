@@ -1,0 +1,8 @@
+{
+  "metrics": {
+    "retries": 0,
+    "timeouts": 0,
+    "outbox_delivered": 0
+  },
+  "outbox": []
+}
