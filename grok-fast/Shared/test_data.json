@@ -1,0 +1,29 @@
+[
+  {
+    "request_id": "shared-550e8400-e29b-41d4-a716-446655440000",
+    "user_id": "shared-user-123",
+    "provider_id": "shared-dr-smith",
+    "service_type": "consultation",
+    "start_time": "2025-12-15T10:00:00Z",
+    "duration_minutes": 30,
+    "notes": "Shared test data - consultation"
+  },
+  {
+    "request_id": "shared-550e8400-e29b-41d4-a716-446655440001",
+    "user_id": "shared-user-456",
+    "provider_id": "shared-dr-jones",
+    "service_type": "followup",
+    "start_time": "2025-12-15T14:00:00Z",
+    "duration_minutes": 15,
+    "notes": "Shared test data - follow-up"
+  },
+  {
+    "request_id": "shared-550e8400-e29b-41d4-a716-446655440002",
+    "user_id": "shared-user-789",
+    "provider_id": "shared-dr-smith",
+    "service_type": "emergency",
+    "start_time": "2025-12-16T09:00:00Z",
+    "duration_minutes": 60,
+    "notes": "Shared test data - emergency"
+  }
+]

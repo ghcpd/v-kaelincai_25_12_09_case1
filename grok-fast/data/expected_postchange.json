@@ -1,0 +1,31 @@
+{
+  "expected_responses": [
+    {
+      "appointment_id": "expected-uuid-1",
+      "status": "confirmed",
+      "start_time": "2025-12-15T10:00:00Z",
+      "end_time": "2025-12-15T10:30:00Z",
+      "calendar_event_id": "cal-123",
+      "retry_count": 0
+    },
+    {
+      "appointment_id": "expected-uuid-2",
+      "status": "confirmed",
+      "start_time": "2025-12-15T14:00:00Z",
+      "end_time": "2025-12-15T14:15:00Z",
+      "calendar_event_id": "cal-456",
+      "retry_count": 0
+    }
+  ],
+  "idempotency_assertions": [
+    {
+      "request_id": "550e8400-e29b-41d4-a716-446655440000",
+      "expected_same_appointment_id": true
+    }
+  ],
+  "performance_targets": {
+    "p95_latency_ms": 2000,
+    "success_rate_percent": 99.0,
+    "max_retry_count": 3
+  }
+}
