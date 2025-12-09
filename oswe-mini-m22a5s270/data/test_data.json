@@ -1,0 +1,7 @@
+[
+  {"case": "healthy_path", "customer_id": "cust-1"},
+  {"case": "idempotency", "customer_id": "cust-2"},
+  {"case": "retry", "customer_id": "cust-3"},
+  {"case": "circuit_breaker", "customer_id": "cust-4"},
+  {"case": "permanent_failure", "customer_id": "cust-5"}
+]
