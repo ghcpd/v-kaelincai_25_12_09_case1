@@ -1,0 +1,54 @@
+{
+  "test_cases": [
+    {
+      "id": "TC001",
+      "tags_csv": "fastapi,python,testing",
+      "unique_count": 3
+    },
+    {
+      "id": "TC002",
+      "tags_csv": "a,b,c,d",
+      "unique_count": 4
+    },
+    {
+      "id": "TC003",
+      "tags_csv": "",
+      "unique_count": 0
+    },
+    {
+      "id": "TC004",
+      "tags_csv": "solo",
+      "unique_count": 1
+    },
+    {
+      "id": "TC005",
+      "tags_csv": "same",
+      "unique_count": 1
+    },
+    {
+      "id": "TC006",
+      "tags_csv": "PYTHON,Python,python",
+      "unique_count": 3
+    },
+    {
+      "id": "TC007",
+      "tags_csv": "tag-1,tag.3,tag@4,tag_2",
+      "unique_count": 4
+    },
+    {
+      "id": "TC008",
+      "tags_csv": "1,10,2,20,3",
+      "unique_count": 5
+    },
+    {
+      "id": "TC009",
+      "tags_csv": "tag001,tag002,tag003,tag004,tag005,tag006,tag007,tag008,tag009,tag010,tag011,tag012,tag013,tag014,tag015,tag016,tag017,tag018,tag019,tag020",
+      "unique_count": 20
+    },
+    {
+      "id": "TC010",
+      "tags_csv": "alpha,beta,delta,epsilon,gamma,zeta",
+      "unique_count": 6
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+## All runtime dependencies
+-r requirements.txt
+
+## Additional development tools
+black==23.12.1
+mypy==1.8.0
+pylint==3.0.3
+coverage==7.4.0
+pytest-cov==4.1.0
+pytest-xdist==3.5.0  # Parallel test execution
+locust==2.20.0  # Load testing
